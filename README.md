@@ -8,7 +8,7 @@ Category: Daily life enhancement.
 Open `public/index.html` in a browser. No build step. Tests: `node test_rules.js`.
 
 ## Deploy
-Hosted on AWS Amplify Hosting (static site). `amplify.yml` is included. (Not deployed yet; needs the owner's AWS account.)
+Live: https://smell-test.amplify.app (AWS Amplify Hosting, Gen 3, static site). Deployed with `aws amplifygen3 deploy -e production --prebuilt public`; only the `public/` folder is published. `amplify.jsonc` holds the app settings.
 
 ## How it works
 Fourteen hand-written rules, each with points, a reason and a safe next step. Score 4+ is high, 2-4 is suspicious. Rules are original to this project.
@@ -19,4 +19,5 @@ A clue, not a guarantee. English only.
 ## License
 MIT (see LICENSE).
 
-Draft status: the Amplify Agent Toolkit skill is NOT yet used; the contest requires it to build and prove the app, so the owner-approved build step must use it.
+## Built with
+AWS Amplify (Gen 3) using the Amplify skill from the Agent Toolkit for AWS (ws agent-toolkit add-skill --skill-name aws-amplify) and the AWS CLI. Original app, written for the AWS Amplify Your Ideas competition.
