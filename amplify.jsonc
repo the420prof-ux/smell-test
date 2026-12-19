@@ -1,0 +1,7 @@
+{
+  "name": "smell-test",
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}
