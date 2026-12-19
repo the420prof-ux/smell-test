@@ -20,4 +20,4 @@ A clue, not a guarantee. English only.
 MIT (see LICENSE).
 
 ## Built with
-AWS Amplify (Gen 3) using the Amplify skill from the Agent Toolkit for AWS (ws agent-toolkit add-skill --skill-name aws-amplify) and the AWS CLI. Original app, written for the AWS Amplify Your Ideas competition.
+AWS Amplify (Gen 3) using the Amplify skill from the Agent Toolkit for AWS (the command `aws agent-toolkit add-skill --skill-name aws-amplify`) and the AWS CLI. Original app, written for the AWS Amplify Your Ideas competition.
